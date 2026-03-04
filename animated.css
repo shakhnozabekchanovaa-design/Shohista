@@ -1,0 +1,5 @@
+.container{
+    height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(to right top,#FF8C00, #FF4500, #FF0000);
+}
