@@ -1,0 +1,10 @@
+import requests
+from pprint import pprint
+link = 'https://dummyjson.com/products'
+response = requests.get(url=link)
+txt = response.json()
+for r in txt['products']:
+    if r['rating']>4:
+        print(r['id'],"-",r['title'])
+        print(f"Narxi: {r['price']}")
+        print(f"Reytingi: {r['rating']}")
